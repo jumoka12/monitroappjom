@@ -5,6 +5,6 @@
 | `com.baixar.musicas.mp3.snap.descargar.musica.original.music.downloader.tube.appa` | 🔴 DOWN | 2026-12-08 03:24 |
 | `com.capcut.aivideoeditor1` | 🔴 DOWN | 2026-10-12 08:17 |
 | `com.huaweihealthandroid.uaelevanhut.huaweihealthoriginalapk` | 🔴 DOWN | 2026-10-02 08:57 |
-| `com.live.football.hd.streaming` | 🔴 DOWN | 2026-12-04 18:10 |
+| `com.live.football.hd.streaming` | 🟢 UP | 2026-12-08 12:55 |
 | `com.naughtymonkeysimulator.prankgames` | 🔴 DOWN | 2026-10-08 02:02 |
 | `com.obbyprison.runescape` | 🔴 DOWN | 2026-10-08 02:02 |
