@@ -2,7 +2,7 @@
 
 | App | Status | Since |
 |---|---|---|
-| `com.baixar.musicas.mp3.snap.descargar.musica.original.music.downloader.tube.appa` | 🟢 UP | 2026-12-16 14:07 |
+| `com.baixar.musicas.mp3.snap.descargar.musica.original.music.downloader.tube.appa` | 🔴 DOWN | 2026-12-17 03:08 |
 | `com.capcut.aivideoeditor1` | 🔴 DOWN | 2026-10-12 08:17 |
 | `com.huaweihealthandroid.uaelevanhut.huaweihealthoriginalapk` | 🔴 DOWN | 2026-10-02 08:57 |
 | `com.live.football.hd.streaming` | 🟢 UP | 2026-12-16 12:32 |
